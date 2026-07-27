@@ -1,6 +1,6 @@
 services:
   api:
-    image: fastapi:v1
+    image: fastapi:v1 
     ports:
       - 8000:8000
     environment:
