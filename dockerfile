@@ -1,4 +1,8 @@
-FROM python:3.12
+ARG PYTHON_VRSION=3.12
+
+FROM python:${PYTHON_VRSION}
+
+ENV APP_ENV=production
 
 WORKDIR /app
 
@@ -8,4 +12,4 @@ RUN pip install -r requirements.txt
 
 COPY . .
 
-CMD ["uvicorn", "main:app", "--host", "0.0.0.0", "--port", "8000"]
+CMD ["uvicorn" , "main:app" , "--host" , "0.0.0.0" , "--port" , "8000", "--reload"]

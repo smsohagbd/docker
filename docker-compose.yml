@@ -7,3 +7,4 @@ services:
       - APP_ENV=${APP_ENV}
       - APP_VERSION=${APP_VERSION}
       - APP_NAME=${APP_NAME}
+    restart: unless-stopped
